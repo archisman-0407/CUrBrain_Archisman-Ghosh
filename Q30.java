@@ -16,16 +16,10 @@ public class Q30 {
                 res[pos--]=rs;
                 r--;
             }
-            else if(ls>rs)
-            {
-                res[pos--]=ls;
-                l++;
-            }
             else
             {
                 res[pos--]=ls;
                 l++;
-                r--;
             }
         }
         System.out.println("Output: ");
